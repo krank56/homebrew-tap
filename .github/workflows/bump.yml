@@ -46,6 +46,7 @@ jobs:
         run: |
           tap="$(brew --repository)/Library/Taps/krank56/homebrew-tap"
           mkdir -p "$(dirname "$tap")" && ln -s "$GITHUB_WORKSPACE" "$tap"
+          brew trust --formula krank56/tap/jenklod-batman
           brew audit --strict krank56/tap/jenklod-batman
           brew install krank56/tap/jenklod-batman
           brew test krank56/tap/jenklod-batman

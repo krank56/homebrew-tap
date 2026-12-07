@@ -5,23 +5,23 @@ class JenklodBatman < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/krank56/jenklod-batman/releases/download/v0.5.0/jenklod-batman_v0.5.0_darwin_arm64.tar.gz"
-      sha256 "87982d02fc729d46b12db990fe41ae4241f2e15aeda2ba03efb98feb44b640da"
+      url "https://github.com/krank56/jenklod-batman/releases/download/v0.6.0/jenklod-batman_v0.6.0_darwin_arm64.tar.gz"
+      sha256 "d9359ea95c99eff6178c0032244a500d565b2f16eaaa3a5adce833145b6d8060"
     end
     on_intel do
-      url "https://github.com/krank56/jenklod-batman/releases/download/v0.5.0/jenklod-batman_v0.5.0_darwin_amd64.tar.gz"
-      sha256 "60ca4c8c6cb44e9842d350024d8679b3eec2f00bc816f868ed51449e0fc51ada"
+      url "https://github.com/krank56/jenklod-batman/releases/download/v0.6.0/jenklod-batman_v0.6.0_darwin_amd64.tar.gz"
+      sha256 "b95b18c7d261715cebcc201baac0af22027ec443cfcf5c03f300cc94c36c34d0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/krank56/jenklod-batman/releases/download/v0.5.0/jenklod-batman_v0.5.0_linux_arm64.tar.gz"
-      sha256 "37e885cfb5c754708be05b0fdee7d521c0d98744d5931e6ea030ff03aa0ed613"
+      url "https://github.com/krank56/jenklod-batman/releases/download/v0.6.0/jenklod-batman_v0.6.0_linux_arm64.tar.gz"
+      sha256 "9a139ff4401fe0232d2eff481eae9a946af8fb8cd54e38eae0336d6c4d643f7d"
     end
     on_intel do
-      url "https://github.com/krank56/jenklod-batman/releases/download/v0.5.0/jenklod-batman_v0.5.0_linux_amd64.tar.gz"
-      sha256 "f563913aa654220c208310c8100e38e21b1b41f198c01aad78b7522b2f0e57b7"
+      url "https://github.com/krank56/jenklod-batman/releases/download/v0.6.0/jenklod-batman_v0.6.0_linux_amd64.tar.gz"
+      sha256 "c0923166b01cc84cbf01589eefc87f0a0d3b70ad4e53828ee2c8d352350e4c22"
     end
   end
 
